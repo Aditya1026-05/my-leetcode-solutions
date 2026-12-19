@@ -383,6 +383,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/Aditya1026-05/my-leetcode-solutions/tree/master/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/Aditya1026-05/my-leetcode-solutions/tree/master/0177-nth-highest-salary) |
 | [0197-rising-temperature](https://github.com/Aditya1026-05/my-leetcode-solutions/tree/master/0197-rising-temperature) |
 | [0584-find-customer-referee](https://github.com/Aditya1026-05/my-leetcode-solutions/tree/master/0584-find-customer-referee) |
 | [0595-big-countries](https://github.com/Aditya1026-05/my-leetcode-solutions/tree/master/0595-big-countries) |
